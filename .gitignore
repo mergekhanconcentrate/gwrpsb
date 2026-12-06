@@ -1,0 +1,39 @@
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# db -- local state, not source
+db/derive_bot.db
+db/*.db
+
+# logs
+logs/
+*.log
+
+# venv
+.venv/
+venv/
+env/
+
+# ide
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# os
+.DS_Store
+Thumbs.db
+
+# dist / build
+dist/
+build/
+*.egg-info/
